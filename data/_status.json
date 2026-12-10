@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-10T09:48:51+00:00",
+ "aktualisiert": "2026-12-10T10:52:30+00:00",
  "letzter_handelstag": "2026-12-09",
  "ok": [
   "NVDA",
@@ -211,8 +211,8 @@
   "EURUSD": "2026-12-10"
  },
  "quartalstermine": {
-  "mit_termin": 98,
-  "ohne_termin": 2,
+  "mit_termin": 100,
+  "ohne_termin": 0,
   "fehler": []
  },
  "quelle": "Yahoo Finance über yfinance 1.8.0"
