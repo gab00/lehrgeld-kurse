@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-10T19:33:13+00:00",
+ "aktualisiert": "2026-12-11T06:37:44+00:00",
  "quelle": "Yahoo Finance (Kalender) über yfinance 1.8.0",
  "termine": {
   "NVDA": "2027-02-24",
@@ -24,7 +24,7 @@
   "CSCO": "2027-02-10",
   "BAC": "2027-01-15",
   "AMAT": "2027-02-11",
-  "COST": "2026-12-10",
+  "COST": null,
   "CAT": "2027-02-02",
   "CVX": "2027-01-29",
   "UNH": "2027-01-12",
