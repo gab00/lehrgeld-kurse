@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-15T06:37:50+00:00",
+ "aktualisiert": "2026-12-15T15:32:04+00:00",
  "quelle": "Yahoo Finance (Kalender) über yfinance 1.8.0",
  "termine": {
   "NVDA": "2027-02-24",
@@ -36,7 +36,7 @@
   "PLTR": "2027-02-01",
   "NFLX": "2027-01-21",
   "HD": "2027-02-23",
-  "ORCL": null,
+  "ORCL": "2027-03-11",
   "WFC": "2027-01-14",
   "IBM": "2027-01-27",
   "GS": "2027-01-19",
