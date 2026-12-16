@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-15T22:01:39+00:00",
+ "aktualisiert": "2026-12-16T00:14:25+00:00",
  "letzter_handelstag": "2026-12-15",
  "ok": [
   "NVDA",
@@ -208,7 +208,7 @@
  },
  "extras": {
   "SP500": "2026-12-15",
-  "EURUSD": "2026-12-15"
+  "EURUSD": "2026-12-16"
  },
  "quartalstermine": {
   "mit_termin": 100,
